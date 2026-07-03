@@ -1,48 +1,150 @@
-## ProntoCheck 🕒📌
+# 🕒 ProntoCheck
 
-**ProntoCheck** es una solución móvil nativa desarrollada en Swift para el 
-control de asistencia laboral en sitio. La aplicación permite gestionar el 
-alta y edición de empleados, automatizando el registro de entradas y 
-salidas mediante la validación combinada de ubicación geográfica (GPS) y 
-captura fotográfica (Cámara), garantizando que el personal se encuentre 
-físicamente en los puntos autorizados.
+A native iOS attendance management application built with **Swift** and **SwiftUI**. ProntoCheck automates employee clock-in and clock-out by combining **GPS geofencing** and **camera verification**, ensuring attendance is recorded only from authorized locations.
 
-## ✨ Características Principales
+---
 
-*   **Gestión de Personal:** Altas, bajas y edición de perfiles de 
-empleados de manera intuitiva.
-*   **Geolocalización Avanzada (GPS):** Validación en tiempo real de 
-coordenadas específicas para asegurar que el registro se realice 
-únicamente dentro del perímetro permitido (Geofencing).
-*   **Validación Visual:** Integración de la cámara del dispositivo para 
-capturar evidencia fotográfica al momento de checar entrada o salida.
-*   **Panel de Control Local:** Historial detallado y control riguroso de 
-las jornadas laborales registradas.
+## ✨ Features
 
-## 🛠️ Tecnologías y Herramientas Utilizadas
+* 👥 Employee Management (Create, Edit, Delete)
+* 📍 GPS validation with geofencing
+* 📷 Camera integration for attendance verification
+* 🕒 Clock In / Clock Out
+* 📋 Attendance history
+* 🌐 REST API integration
+* 🔐 Secure authentication
+* 📱 Native iOS experience
 
-*   **Lenguaje:** Swift
-*   **Interfaz de Usuario:** SwiftUI, UIKit.
-*   **Localización y Mapas:** CoreLocation (GPS y manejo de coordenadas 
-específicas)
-*   **Hardware y Multimedia:** AVFoundation / PhotosUI (Acceso seguro a la 
-cámara)
+---
 
+## 🏗️ Architecture
 
-## 📱 Capturas de Pantalla / Demostración
+This project follows the **MVVM (Model–View–ViewModel)** architecture to promote scalability, maintainability, and separation of concerns.
 
-| Alta de Empleado | Registro de Entrada (GPS/Cámara) |
-| :---: | :---: |
-| ![Alta Empleados](screenshots/employee_onboarding.jpeg) | 
-![Checador](screenshots/time_clock.jpeg) |
-![employees](screenshots/employees.jpeg) |
+```text
+Presentation
+│
+├── Views
+├── ViewModels
+│
+Domain
+│
+├── Models
+├── Repositories
+│
+Data
+│
+├── Network
+├── Services
+└── API
+```
 
-## 🚀 Instalación y Requisitos
+---
 
-1. Clona este repositorio usando tu llave SSH:
-   ```bash
-   git clone git@github.com:luisvicente2021/ProntoCheck.git
-   ```
-2. Abre el archivo `ProntoCheck.xcodeproj` en Xcode.
-3. Asegúrate de otorgar los permisos de **Cámara** y **Localización** al 
-ejecutar la aplicación en el simulador o dispositivo físico.
+## 🛠️ Tech Stack
+
+| Technology   | Description           |
+| ------------ | --------------------- |
+| Swift        | Programming Language  |
+| SwiftUI      | User Interface        |
+| CoreLocation | GPS & Geofencing      |
+| AVFoundation | Camera Access         |
+| URLSession   | Networking            |
+| REST API     | Backend Communication |
+| MVVM         | Architecture Pattern  |
+| Git & GitHub | Version Control       |
+
+---
+
+## 📁 Project Structure
+
+```text
+ProntoCheck
+│
+├── App
+├── Core
+│   ├── Extensions
+│   ├── FaceRecognition
+│   ├── Location
+│   ├── Network
+│   └── State
+│
+├── Features
+│   ├── AdminLogin
+│   ├── Asistencia
+│   ├── Empleados
+│   ├── PuntosAcceso
+│   └── Reloj
+│
+├── Resources
+└── Preview Content
+```
+
+---
+
+## 📸 Screenshots
+
+|           Employee Registration           |         Attendance Clock         |
+| :---------------------------------------: | :------------------------------: |
+| ![](screenshots/employee_onboarding.jpeg) | ![](screenshots/time_clock.jpeg) |
+
+|       Employee Management       |
+| :-----------------------------: |
+| ![](screenshots/employees.jpeg) |
+
+---
+
+## 🚀 Getting Started
+
+Clone the repository:
+
+```bash
+git clone git@github.com:luisvicente2021/ProntoCheck-iOS.git
+```
+
+Open the project:
+
+```bash
+open ProntoCheck.xcodeproj
+```
+
+Run the application using **Xcode** and grant **Camera** and **Location** permissions when prompted.
+
+---
+
+## 📋 Requirements
+
+* macOS
+* Xcode
+* iOS Simulator or Physical Device
+* Swift
+
+---
+
+## 🔮 Roadmap
+
+* [x] Employee Management
+* [x] GPS Validation
+* [x] Camera Integration
+* [x] Attendance Registration
+* [ ] Face Recognition
+* [ ] Push Notifications
+* [ ] Offline Mode
+* [ ] Unit Tests
+* [ ] CI/CD Pipeline
+
+---
+
+## 👨‍💻 Author
+
+**Luis Ángel Robles**
+
+iOS Developer
+
+GitHub: https://github.com/luisvicente2021
+
+---
+
+## 📄 License
+
+This project was developed for educational and portfolio purposes.
