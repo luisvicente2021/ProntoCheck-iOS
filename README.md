@@ -22,14 +22,12 @@ las jornadas laborales registradas.
 ## 🛠️ Tecnologías y Herramientas Utilizadas
 
 *   **Lenguaje:** Swift
-*   **Interfaz de Usuario:** SwiftUI / UIKit *(Deja solo la que hayas 
-usado)*
+*   **Interfaz de Usuario:** SwiftUI, UIKit.
 *   **Localización y Mapas:** CoreLocation (GPS y manejo de coordenadas 
 específicas)
 *   **Hardware y Multimedia:** AVFoundation / PhotosUI (Acceso seguro a la 
 cámara)
-*   **Persistencia de Datos:** CoreData / SwiftData / UserDefaults *(Deja 
-la que hayas usado)*
+
 
 ## 📱 Capturas de Pantalla / Demostración
 
