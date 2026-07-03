@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "6B27FCA3-C1F7-4927-9226-750650044BF0"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "587DDE1E-E8A7-48AC-A8D3-3FCEDFDC004E"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "ProntoCheck/RelojViewModel.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "108"
+            endingLineNumber = "108"
+            landmarkName = "buscarEmpleadoPorRostro(_:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "C91B508A-DAD7-4803-9199-C201547B14AC"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "ProntoCheck/RelojViewModel.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "105"
+            endingLineNumber = "105"
+            landmarkName = "buscarEmpleadoPorRostro(_:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "C91B508A-DAD7-4803-9199-C201547B14AC - a0944650dbf818d"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "ProntoCheck.RelojViewModel.buscarEmpleadoPorRostro(Swift.Array&lt;Swift.Float&gt;) -&gt; Swift.Optional&lt;ProntoCheck.Empleado&gt;"
+                  moduleName = "ProntoCheck"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/usuario/Desktop/ProntoCheck/ProntoCheck/ProntoCheck/RelojViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "98"
+                  endingLineNumber = "98"
+                  offsetFromSymbolStart = "1680">
+               </Location>
+               <Location
+                  uuid = "C91B508A-DAD7-4803-9199-C201547B14AC - a0944650dbf81b2"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "ProntoCheck.RelojViewModel.buscarEmpleadoPorRostro(Swift.Array&lt;Swift.Float&gt;) -&gt; Swift.Optional&lt;ProntoCheck.Empleado&gt;"
+                  moduleName = "ProntoCheck"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/usuario/Desktop/ProntoCheck/ProntoCheck/ProntoCheck/RelojViewModel.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "97"
+                  endingLineNumber = "97"
+                  offsetFromSymbolStart = "876">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>
